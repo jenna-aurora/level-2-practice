@@ -69,7 +69,7 @@ askButton.addEventListener("click", askRick);
 
 // ---------- Extra (if you finish early) ----------
 // 1. Change who answers: edit the  character  line to be Morty, Summer, or anyone you like.
-//
+
 // 2. Some APIs take the key in the URL instead of a header. Gemini accepts both.
 //    a. Delete the "x-goog-api-key" header line.
 //    b. Change the fetch address to:  `${url}?key=${GEMINI_KEY}`
